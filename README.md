@@ -56,6 +56,21 @@ Refinishing the basement space. Currently working through drywall installation a
 
 ---
 
+## Shopping List 🛒
+
+### Needed for Next Session
+- [ ] 1 inch wide long piece of wood (furring strip/trim)
+- [ ] 2 metal junction boxes with covers
+- [ ] 1 single switch old work box
+
+### Still Need to Purchase
+- [ ] Drop ceiling grid system
+- [ ] Ceiling tiles
+- [ ] Paint (walls & ceiling)
+- [ ] Flooring material
+
+---
+
 ## Materials & Costs 💰
 
 | Item | Quantity | Cost | Store | Notes |
@@ -63,6 +78,9 @@ Refinishing the basement space. Currently working through drywall installation a
 | Drywall sheets | TBD | $TBD | TBD | TBD |
 | Drywall screws | TBD | $TBD | TBD | TBD |
 | Joint compound | TBD | $TBD | TBD | TBD |
+| Furring strip (1" wide) | 1 | $TBD | TBD | For remaining section |
+| Metal junction boxes | 2 | $TBD | TBD | With covers |
+| Single switch old work box | 1 | $TBD | TBD | For electrical |
 | Drop ceiling grid | TBD | $TBD | TBD | TBD |
 | Ceiling tiles | TBD | $TBD | TBD | TBD |
 | **TOTAL** | - | **$TBD** | - | - |
